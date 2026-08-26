@@ -30,8 +30,7 @@ namespace RedditEmblemAPI
                 {
                     builder.WithOrigins("http://127.0.0.1:8080", 
                                         "https://github.com/hyperfirefly/FETTRPG.github.io",
-                                        "https://FETTRPG.github.io",
-                                        "https://redditemblem.github.io");
+                                        "https://FETTRPG.github.io"); //"https://redditemblem.github.io");
                 });
             });
 
